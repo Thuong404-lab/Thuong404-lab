@@ -26,11 +26,7 @@
 <h3>🖥️ Website Preview</h3>
 
 <p align="center">
-  <a href="https://thuong-eng.vercel.app/">
-    <img src="./assets/thuongeng.png"
-         alt="ThuongEng Website Preview"
-         width="100%"/>
-  </a>
+  <a href="https://thuong-eng.vercel.app/"></a>
 </p>
 
 <p align="center">
