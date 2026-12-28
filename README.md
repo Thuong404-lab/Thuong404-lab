@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-  <a href="https://thuong-eng.vercel.app/">
+  <a href="https://thuongeng.vercel.app/">
     <img src="https://img.shields.io/badge/EXPLORE_THUONGENG-LIVE_DEMO-FF9800?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
   </a>
 </p>
